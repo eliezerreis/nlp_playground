@@ -1,0 +1,47 @@
+# --- JetBrains / PyCharm ---
+.idea/
+*.iml
+
+# --- Python bytecode / caches ---
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.pytype/
+.pyre/
+
+# --- Virtual environments & local runtime stuff ---
+.venv/
+venv/
+.env/
+.env.*
+.python-version
+
+# --- Jupyter ---
+**/.ipynb_checkpoints/
+**/.jupyter_cache/
+**/.nbconvert/
+
+# --- Build / packaging ---
+build/
+dist/
+*.egg-info/
+pip-wheel-metadata/
+
+# --- Coverage / reports ---
+.coverage*
+htmlcov/
+coverage.xml
+
+# --- Logs / temp ---
+*.log
+logs/
+.tmp/
+temp/
+tmp/
+
+# --- OS files ---
+.DS_Store
+Thumbs.db
